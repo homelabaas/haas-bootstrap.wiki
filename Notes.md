@@ -6,7 +6,7 @@ Assuming 7bbb4f529760 is the id of the source postgres container:
 
 ```bash
 docker exec -t 7bbb4f529760 pg_dump homelabdevops -U postgres --encoding=UTF8 -f /tmp/homelabdevops.sql
-docker cp 7bbb4f529760:/tmp/out.sql homelabdevops.sql
+docker cp 7bbb4f529760:/tmp/homelabdevops.sql homelabdevops.sql
 scp ./homelabdevops.sql  shade@haasinfra.blingtowers.com:/tmp/homelabdevops.sql
 ```
 
